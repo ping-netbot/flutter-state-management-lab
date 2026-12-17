@@ -1,0 +1,9 @@
+00:00 +0: loading /tmp/mt/flutter/counter_lab/test/app_test.dart
+00:00 +0: /tmp/mt/flutter/counter_lab/test/app_test.dart: Event counter, dark theme and Listener message
+00:01 +1: /tmp/mt/flutter/counter_lab/test/app_test.dart: Cubit warns when crossing zero and reports -10
+00:01 +2: /tmp/mt/flutter/counter_lab/test/app_test.dart: Cubit reports +10
+00:01 +3: loading /tmp/mt/flutter/counter_lab/test/state_test.dart
+00:02 +3: /tmp/mt/flutter/counter_lab/test/state_test.dart: CounterBloc handles increments and decrements
+00:02 +4: /tmp/mt/flutter/counter_lab/test/state_test.dart: ThemeBloc toggles both directions
+00:02 +5: /tmp/mt/flutter/counter_lab/test/state_test.dart: CounterCubit exposes direct commands
+00:02 +6: All tests passed!
